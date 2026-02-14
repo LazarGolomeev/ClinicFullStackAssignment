@@ -1,0 +1,40 @@
+.patient-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.patient-info-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.patient-info-text p {
+  margin: 0 0 8px;
+}
+
+.patient-info-text p:last-child {
+  margin-bottom: 0;
+}
+
+.patient-detiails {
+  white-space: nowrap;
+}
+
+.photo-wrap {
+  margin: 0;
+}
+
+.photo-wrap-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.patient-details-photo {
+  width: min(250px, 100%);
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  object-fit: cover;
+}

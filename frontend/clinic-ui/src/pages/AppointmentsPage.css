@@ -1,0 +1,25 @@
+.appointments-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.appointments-list-wrap {
+  overflow-x: auto;
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.appointments-table th,
+.appointments-table td {
+  border: 1px solid #e5e7eb;
+  padding: 8px;
+  text-align: left;
+}
+
+.appointments-table th {
+  background: #f8fafc;
+}

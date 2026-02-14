@@ -1,0 +1,10 @@
+# Build
+bin/
+obj/
+
+# Local database
+clinic.db
+
+# Uploaded files
+wwwroot/uploads/
+wwwrootuploads/

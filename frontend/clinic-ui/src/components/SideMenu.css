@@ -1,0 +1,28 @@
+.side-menu {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.side-menu-title {
+  margin-top: 0;
+}
+
+.side-menu-list {
+  display: grid;
+  gap: 10px;
+}
+
+.side-menu-button {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+
+.side-menu-button.is-active {
+  background: #f1f5f9;
+  font-weight: 600;
+}

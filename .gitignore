@@ -1,0 +1,31 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vs/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+logs/
+
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Frontend artifacts
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
+
+# SQLite / runtime app data
+backend/ClinicApi/clinic.db
+backend/ClinicApi/wwwroot/uploads/
+backend/ClinicApi/wwwrootuploads/

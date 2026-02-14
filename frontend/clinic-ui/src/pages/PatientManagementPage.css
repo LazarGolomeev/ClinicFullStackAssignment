@@ -1,0 +1,51 @@
+.patient-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.patient-list-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.patient-link {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  padding: 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.patient-information {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.patient-name {
+  font-weight: 600;
+}
+
+.patient-address {
+  color: #475569;
+}
+
+.patient-photo {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #cbd5e1;
+  margin-left: auto;
+  object-fit: cover;
+}
